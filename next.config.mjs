@@ -4,7 +4,7 @@ const nextConfig = {
     return [
       {
         source: '/ryd/01/aryd/62846i.pdf',
-        destination: '/moaf.pdf',
+        destination: '/mofa.pdf',
       },
     ]
   },
